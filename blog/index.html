@@ -365,7 +365,7 @@
           articleCard.setAttribute('itemtype', 'https://schema.org/Article');
           
           const imageHTML = article.image 
-            ? `<img src="${article.image}" ${article.imageSrcSet ? `srcset="${article.imageSrcSet}" sizes="(max-width: 768px) calc(100vw - 40px), 960px" width="1536" height="1024"` : ''} alt="${article.imageAlt || article.title}" loading="lazy" decoding="async" style="width: 100%; height: 250px; object-fit: cover;" itemprop="image">`
+            ? `<img ${article.imageSrcSet ? `srcset="${article.imageSrcSet}" sizes="(max-width: 768px) calc(100vw - 40px), 960px" width="1536" height="1024"` : ''} alt="${article.imageAlt || article.title}" loading="lazy" decoding="async" style="width: 100%; height: 250px; object-fit: cover;" itemprop="image">`
             : '';
             
           articleCard.innerHTML = `
@@ -378,10 +378,14 @@
                 <span><i class="fa-solid fa-user" aria-hidden="true"></i> <span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">${article.author}</span></span></span>
               </div>
               <p itemprop="description">${article.description}</p>
-              <a href="${article.url || article.id + '.html'}" class="btn" itemprop="url" aria-label="Lire l'article complet : ${article.title}">Lire l'article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              <a class="btn" itemprop="url" aria-label="Lire l'article complet : ${article.title}">Lire l'article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           `;
           
+          // Adresses posées par le DOM : aucun faux lien ${…} dans le code source pour les robots.
+          const cardImage = articleCard.querySelector('img');
+          if (cardImage) cardImage.src = article.image;
+          articleCard.querySelector('a.btn').href = article.url || article.id + '.html';
           blogList.appendChild(articleCard);
         });
       }
