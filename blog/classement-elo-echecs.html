@@ -4,13 +4,12 @@
   <script src="../cookies.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Classement Elo aux Échecs : Comment Ça Marche</title>
-  <meta name="description" content="Le classement Elo expliqué simplement : qui était Arpad Elo, comment l'Elo se calcule, ce que valent 1200, 1500, 2000, 2500 points. Guide complet 2026.">
-  <meta name="keywords" content="classement Elo échecs, Elo échecs explication, comment calculer Elo, Arpad Elo, Elo FIDE, niveau Elo échecs, classement FIDE">
+  <title>Classement Elo aux échecs : calcul et niveaux expliqués</title>
+  <meta name="description" content="Comment fonctionne le classement Elo aux échecs ? Comprenez le calcul, les repères de niveau et les différences entre FIDE, Chess.com et Lichess.">
   <meta name="author" content="Nicolas Musicki">
 
-  <meta property="og:title" content="Classement Elo aux Échecs : Comment ça Fonctionne">
-  <meta property="og:description" content="L'Elo expliqué simplement. Qui était Arpad Elo, comment ça se calcule, ce que valent les différents niveaux.">
+  <meta property="og:title" content="Classement Elo aux échecs : calcul et niveaux expliqués">
+  <meta property="og:description" content="Comment fonctionne le classement Elo aux échecs ? Comprenez le calcul, les repères de niveau et les différences entre FIDE, Chess.com et Lichess.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.cours-echecs-paris.fr/blog/classement-elo-echecs.html">
   <meta property="og:image" content="https://www.cours-echecs-paris.fr/blog/images/arpad-elo.jpg">
@@ -21,8 +20,8 @@
   <meta property="article:section" content="Culture Échecs">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Classement Elo aux Échecs : Comment ça Fonctionne">
-  <meta name="twitter:description" content="Le classement Elo expliqué simplement : calcul, niveaux, histoire.">
+  <meta name="twitter:title" content="Classement Elo aux échecs : calcul et niveaux expliqués">
+  <meta name="twitter:description" content="Comment fonctionne le classement Elo aux échecs ? Comprenez le calcul, les repères de niveau et les différences entre FIDE, Chess.com et Lichess.">
   <meta name="twitter:image" content="https://www.cours-echecs-paris.fr/blog/images/arpad-elo.jpg">
 
   <link rel="canonical" href="https://www.cours-echecs-paris.fr/blog/classement-elo-echecs.html">
@@ -31,8 +30,8 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Classement Elo aux Échecs : Comment ça Fonctionne Vraiment",
-  "description": "Le système Elo expliqué simplement : histoire, calcul, niveaux, limites.",
+  "headline": "Classement Elo aux échecs : calcul, niveaux et différences",
+  "description": "Comment fonctionne le classement Elo aux échecs ? Comprenez le calcul, les repères de niveau et les différences entre FIDE, Chess.com et Lichess.",
   "author": {
     "@type": "Person",
     "name": "Nicolas Musicki",
@@ -51,7 +50,7 @@
     ]
   },
   "datePublished": "2026-04-20",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-12-05",
   "publisher": {
     "@type": "Organization",
     "name": "Nicolas Musicki",
@@ -69,37 +68,45 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Qu'est-ce que le classement Elo aux échecs ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Le classement Elo est un système de mesure probabiliste du niveau aux échecs, inventé par le physicien hongrois-américain Arpad Elo, adopté par la fédération américaine en 1960 puis par la FIDE en 1970. Il prédit le résultat d'une partie à partir de la différence de niveau : avec 200 points d'écart, le joueur le plus fort gagne environ 76 % des parties. Une partie de tournoi fait généralement gagner ou perdre entre 5 et 15 points Elo."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Quel est un bon classement Elo aux échecs ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Aux échecs, un joueur est débutant absolu sous 800 Elo, intermédiaire entre 1200 et 1500, joueur de club entre 1500 et 1800 et fort joueur de club entre 1800 et 2100. Le titre de Grand Maître correspond à 2500 Elo et plus, détenu par environ 2000 joueurs dans le monde. Un amateur sérieux qui joue régulièrement et prend des cours peut atteindre 1600 à 1800 Elo en 2 à 3 ans."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Pourquoi mon Elo Lichess est-il plus élevé que mon Elo FIDE ?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Les classements en ligne sont gonflés par rapport au classement FIDE : un joueur à 1800 sur Lichess vaut environ 1500 Elo FIDE, et 1800 sur Chess.com vaut environ 1450 à 1500 FIDE. L'équivalence approximative est 1500 FIDE = 1600 FFE = 1800 Lichess = 1850 Chess.com. Pour comparer un Elo en ligne avec des joueurs de club, il faut le diviser par environ 1,2."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qu’est-ce que le classement Elo aux échecs ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le classement Elo estime la force relative d’un joueur à partir de ses résultats face à des adversaires classés. Il ne mesure ni son intelligence ni son potentiel de progression."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Question",
+      "name": "Comment se calcule une variation Elo ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le principe est de multiplier la différence entre score réel et score attendu par un coefficient K. Avec K égal à 20, une victoire contre un joueur de même classement donne une variation illustrative de dix points, avant les règles de calcul de la période."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Est-ce que 1200 Elo est un bon niveau ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cela dépend du classement : précisez la plateforme, la cadence et le caractère provisoire ou établi du chiffre. Les catégories débutant et intermédiaire ne constituent pas une classification universelle identique entre sites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on convertir son Elo Lichess ou Chess.com en Elo FIDE ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il n’existe pas de conversion fixe fiable pour un individu. Les systèmes, les populations et les cadences diffèrent. Suivez votre progression au sein d’un même classement et jouez des compétitions homologuées pour obtenir le classement officiel correspondant."
+      }
+    }
+  ]
+}
+</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,11 +149,12 @@
       <a href="./">Blog</a> <i class="fa-solid fa-chevron-right"></i>
       <span>Classement Elo</span>
     </div>
-    <h1>Classement Elo aux Échecs :<br><span class="subtitle">Comment ça Fonctionne Vraiment (et ce que votre Elo dit de vous)</span></h1>
+    <h1>Classement Elo aux échecs : calcul, niveaux et différences</h1>
+    <p class="subtitle">Comment ça Fonctionne Vraiment (et ce que votre Elo dit de vous)</p>
     <div class="article-meta">
       <span><i class="fa-solid fa-user"></i> Nicolas Musicki</span>
       <span><i class="fa-solid fa-calendar"></i> 20 avril 2026</span>
-      <span><i class="fa-solid fa-clock"></i> 10 min de lecture</span>
+      <span><i class="fa-solid fa-clock"></i> 6 min de lecture</span>
     </div>
   </div>
 </header>
@@ -160,288 +168,28 @@
       <p style="text-align: center; font-style: italic; font-size: 0.9em; color: #666; margin-top: 8px;">Arpad Elo (1903-1992), physicien hongrois-américain, créateur du système qui porte son nom.</p>
     </div>
 
-    <div class="article-intro">
-      <p class="lead">
-        <strong>« 1200 Elo, c'est bien ? »</strong> <strong>« Mon fils est à 900, il progresse ? »</strong> <strong>« Pour passer de 1500 à 1800, il faut combien de temps ? »</strong> Ces questions reviennent sans cesse, et c'est normal : le <strong>classement Elo</strong> est <em>la</em> mesure universelle du niveau aux échecs. Mais peu de joueurs savent vraiment comment ça marche.
-      </p>
-      <p>
-        Dans ce guide, on démystifie tout : qui a inventé l'Elo, comment il se calcule (sans formule indigeste), ce que chaque niveau signifie concrètement, et les limites du système. À la fin, vous saurez exactement ce que votre Elo dit de vous — et ce qu'il faut pour franchir le prochain palier.
-      </p>
-    </div>
 
-    <div class="highlight-box">
-      <strong>L'essentiel en 30 secondes :</strong> Le classement Elo est une mesure probabiliste du niveau aux échecs, inventée par le physicien Arpad Elo et adoptée par la FIDE en 1970. Une différence de 200 points Elo signifie que le joueur le plus fort gagne environ 76 % des parties ; au-delà de 400 points d'écart, il gagne plus de 90 % des parties. Aux échecs, un joueur est débutant absolu sous 800 Elo, intermédiaire entre 1200 et 1500, joueur de club entre 1500 et 1800, et Grand Maître à partir de 2500. Les classements en ligne sont gonflés d'environ 150 à 200 points : 1800 sur Lichess vaut environ 1500 Elo FIDE. Le record du plus haut Elo humain est de 2882, atteint par Magnus Carlsen en mai 2014.
-    </div>
-
-    <div class="table-of-contents">
-      <h2><i class="fa-solid fa-list"></i> Sommaire</h2>
-      <ul>
-        <li><a href="#qui-est-elo">Qui était Arpad Elo ?</a></li>
-        <li><a href="#comment-ca-marche">Comment fonctionne le système (sans maths)</a></li>
-        <li><a href="#les-niveaux">Ce que valent les différents niveaux</a></li>
-        <li><a href="#progresser">Combien de temps pour progresser de 200 points</a></li>
-        <li><a href="#fide-fede">FIDE, Fédé, lichess, chess.com : quelles différences</a></li>
-        <li><a href="#limites">Les limites du système</a></li>
-        <li><a href="#top-joueurs">Les Elos record de l'histoire</a></li>
-      </ul>
-    </div>
-
-    <section id="qui-est-elo">
-      <h2>1. Qui était Arpad Elo ?</h2>
-
-      <p>Contrairement à ce que pensent beaucoup de joueurs, <strong>« Elo » n'est pas un acronyme</strong>. C'est le nom de famille d'un homme : <strong>Arpad Emrick Elo</strong> (1903-1992), physicien hongrois-américain qui enseignait à l'université Marquette dans le Wisconsin.</p>
-
-      <p>Elo était lui-même un bon joueur d'échecs (maître américain dans les années 1930-40, avec un Elo estimé autour de 2300). Il était passionné par les mathématiques appliquées, et frustré par le système de classement utilisé à l'époque par la Fédération américaine des échecs, qu'il trouvait imprécis.</p>
-
-      <p>Il a donc conçu, dans les années 1950, un <strong>nouveau système de classement</strong> basé sur les lois de la probabilité — spécifiquement sur la loi normale (en cloche). Son idée : <strong>le résultat d'une partie entre deux joueurs peut être prédit de manière probabiliste à partir de leur différence de niveau</strong>. Si cette différence est faible, les chances sont proches de 50/50. Si elle est grande, le joueur fort gagne presque systématiquement.</p>
-
-      <p>La <strong>Fédération américaine (USCF)</strong> adopte son système en 1960, puis la <strong>FIDE</strong> (fédération internationale) en 1970. Aujourd'hui, le système Elo est utilisé non seulement aux échecs, mais aussi au tennis, au football, au baseball, et même comme base de plusieurs algorithmes de matchmaking dans les jeux vidéo.</p>
-
-      <div class="intro-box">
-        <strong>Le saviez-vous ?</strong> Mark Zuckerberg a utilisé une variante du système Elo dans <em>Facemash</em> (2003), l'ancêtre de Facebook, pour classer les étudiants de Harvard selon leur photogénie. Vous avez tous vu <em>The Social Network</em> — c'est cette formule qui s'affiche sur la vitre de la chambre d'étudiant.
-      </div>
-    </section>
-
-    <section id="comment-ca-marche">
-      <h2>2. Comment ça marche (sans les maths)</h2>
-
-      <p>Le principe est simple :</p>
-
-      <ol>
-        <li><strong>Chaque joueur a un Elo</strong> qui représente son niveau estimé (ex : 1500).</li>
-        <li><strong>Avant chaque partie officielle</strong>, on calcule une <em>probabilité de victoire</em> pour chaque joueur, basée sur la différence d'Elo. Un joueur 1700 contre un joueur 1500 (différence : +200 Elo) a environ 76 % de chances de gagner.</li>
-        <li><strong>Après la partie</strong>, si le résultat correspond aux attentes, les Elos bougent peu. Si le résultat surprend (le plus faible gagne, ou le plus fort perd), les Elos bougent davantage.</li>
-      </ol>
-
-      <p>En pratique, une partie à un tournoi vous fait généralement gagner ou perdre entre <strong>5 et 15 points Elo</strong>, selon la différence avec votre adversaire et le résultat.</p>
-
-      <h3>La règle du +200</h3>
-
-      <p>C'est l'une des règles clés du système : <strong>une différence de 200 points Elo</strong> signifie que le joueur le plus fort gagnera environ <strong>76 % des parties</strong>. Au-delà de 400 points d'écart, le joueur le plus fort gagne quasi-systématiquement (> 90 %).</p>
-
-      <p>Autrement dit, si vous êtes classé 1500 et votre ami est classé 1100, vous n'avez presque aucune chance de <em>perdre</em> contre lui — mais lui gagne quand même ~10 % de vos parties, donc il continue à apprendre à vos côtés.</p>
-
-      <h3>Le coefficient K</h3>
-
-      <p>Un détail technique pour les curieux : l'ampleur des variations Elo dépend d'un coefficient appelé <em>K</em>. Plus le K est élevé, plus les Elos bougent vite. À la FIDE :</p>
-
-      <ul>
-        <li><strong>K = 40</strong> pour les joueurs nouveaux ou les juniors (Elo progresse vite, car incertain).</li>
-        <li><strong>K = 20</strong> pour les joueurs stables sous 2400.</li>
-        <li><strong>K = 10</strong> pour les Grands Maîtres (leur Elo bouge très lentement car très fiable).</li>
-      </ul>
-    </section>
-
-    <section id="les-niveaux">
-      <h2>3. Ce que valent concrètement les différents niveaux</h2>
-
-      <p>Les chiffres abstraits, c'est bien. Comprendre ce que ça signifie en termes de jeu, c'est mieux. Voici le <strong>référentiel des niveaux Elo</strong>, avec une description réaliste de chaque palier :</p>
-
-      <table style="width:100%; border-collapse: collapse; margin: 1em 0;">
-        <thead style="background:#3E2C1C; color:#F0D9B5;">
-          <tr>
-            <th style="padding:10px; text-align:left;">Elo</th>
-            <th style="padding:10px; text-align:left;">Niveau</th>
-            <th style="padding:10px; text-align:left;">Caractéristiques</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr style="background:#FAF6EA;">
-            <td style="padding:10px;"><strong>< 800</strong></td>
-            <td style="padding:10px;">Débutant absolu</td>
-            <td style="padding:10px;">Connaît les règles. Laisse des pièces en prise régulièrement.</td>
-          </tr>
-          <tr>
-            <td style="padding:10px;"><strong>800 – 1200</strong></td>
-            <td style="padding:10px;">Débutant avancé</td>
-            <td style="padding:10px;">Ne gaffe plus le matériel facilement. Commence à voir des tactiques simples.</td>
-          </tr>
-          <tr style="background:#FAF6EA;">
-            <td style="padding:10px;"><strong>1200 – 1500</strong></td>
-            <td style="padding:10px;">Intermédiaire</td>
-            <td style="padding:10px;">Connaît quelques ouvertures. Reconnaît les motifs tactiques courants.</td>
-          </tr>
-          <tr>
-            <td style="padding:10px;"><strong>1500 – 1800</strong></td>
-            <td style="padding:10px;">Joueur de club</td>
-            <td style="padding:10px;">Répertoire d'ouverture stable. Calcul correct sur 2-3 coups.</td>
-          </tr>
-          <tr style="background:#FAF6EA;">
-            <td style="padding:10px;"><strong>1800 – 2100</strong></td>
-            <td style="padding:10px;">Fort joueur de club</td>
-            <td style="padding:10px;">Niveau tournoi sérieux. Compréhension stratégique solide.</td>
-          </tr>
-          <tr>
-            <td style="padding:10px;"><strong>2100 – 2300</strong></td>
-            <td style="padding:10px;">Candidat Maître (CM)</td>
-            <td style="padding:10px;">Maîtrise technique. Niveau semi-pro.</td>
-          </tr>
-          <tr style="background:#FAF6EA;">
-            <td style="padding:10px;"><strong>2300 – 2400</strong></td>
-            <td style="padding:10px;">Maître FIDE (FM)</td>
-            <td style="padding:10px;">Titre officiel FIDE. Niveau national.</td>
-          </tr>
-          <tr>
-            <td style="padding:10px;"><strong>2400 – 2500</strong></td>
-            <td style="padding:10px;">Maître International (IM)</td>
-            <td style="padding:10px;">Titre mondial. Peut vivre des échecs.</td>
-          </tr>
-          <tr style="background:#FAF6EA;">
-            <td style="padding:10px;"><strong>2500 – 2700</strong></td>
-            <td style="padding:10px;">Grand Maître (GM)</td>
-            <td style="padding:10px;">Titre ultime. ~2000 GM dans le monde.</td>
-          </tr>
-          <tr>
-            <td style="padding:10px;"><strong>2700+</strong></td>
-            <td style="padding:10px;">Super-Grand Maître</td>
-            <td style="padding:10px;">Top 50 mondial. Candidats au titre mondial.</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p>Un joueur amateur sérieux qui joue régulièrement et prend des cours peut espérer atteindre <strong>1600-1800 Elo en 2-3 ans</strong>. Au-delà, les paliers demandent beaucoup plus d'efforts. Pour plus de détails, lis <a href="combien-temps-devenir-bon-echecs.html">notre article sur le temps nécessaire pour devenir bon aux échecs</a>.</p>
-    </section>
-
-    <section id="progresser">
-      <h2>4. Combien de temps pour progresser de 200 points ?</h2>
-
-      <p>C'est la question à un million de francs. La réponse dépend de 3 facteurs :</p>
-
-      <ol>
-        <li><strong>Votre point de départ.</strong> Passer de 800 à 1000 est beaucoup plus rapide que passer de 1800 à 2000.</li>
-        <li><strong>Le volume d'entraînement.</strong> 1h par jour = progression lente. 2-3h par jour structurées = progression rapide.</li>
-        <li><strong>La qualité du travail.</strong> 2h de jeu non analysé = peu de progression. 1h de jeu + analyse + étude ciblée = beaucoup.</li>
-      </ol>
-
-      <p>Comme repère grossier, voici les durées typiques pour gagner +200 points Elo avec un travail <em>régulier et structuré</em> :</p>
-
-      <ul>
-        <li><strong>De 800 à 1000 :</strong> 2-4 mois</li>
-        <li><strong>De 1200 à 1400 :</strong> 6-12 mois</li>
-        <li><strong>De 1500 à 1700 :</strong> 12-18 mois</li>
-        <li><strong>De 1800 à 2000 :</strong> 2-3 ans</li>
-        <li><strong>De 2100 à 2300 :</strong> 5-10 ans</li>
-        <li><strong>Au-delà de 2300 :</strong> une vie entière ou jamais</li>
-      </ul>
-
-      <p>Le fait qu'il faille <em>de plus en plus de temps</em> pour chaque palier supplémentaire est appelé la <strong>loi des rendements décroissants</strong>. Elle s'applique à presque tous les domaines de performance.</p>
-
-      <p>Si vous stagnez et que vous voulez des outils concrets, lisez notre article sur <a href="stagnation-echecs-progresser.html">la stagnation aux échecs et comment la briser</a>.</p>
-    </section>
-
-    <!-- CTA Guide Gratuit -->
-    <aside style="background:linear-gradient(135deg,#F0D9B5 0%,#D4A56A 100%);border-radius:12px;padding:28px 28px;margin:30px 0 40px;display:flex;gap:24px;align-items:center;box-shadow:0 8px 24px rgba(139,90,43,0.18);flex-wrap:wrap;">
-      <picture><source srcset="../couverture-guide-v1-220.avif" type="image/avif"><source srcset="../couverture-guide-v1-220.webp" type="image/webp"><img src="../couverture-guide-v1.png" alt="Couverture du guide des échecs pour débutants" style="width:110px;height:auto;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,0.2);flex-shrink:0;"></picture>
-      <div style="flex:1;min-width:240px;">
-        <div style="font-family:'Playfair Display',Georgia,serif;font-size:11px;text-transform:uppercase;letter-spacing:3px;color:#3E2C1C;opacity:0.85;margin-bottom:6px;">📕 Guide gratuit — 95 pages PDF</div>
-        <h3 style="font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#3E2C1C;margin:0 0 8px;line-height:1.2;">Envie de commencer à monter votre Elo ?</h3>
-        <p style="font-family:Lora,serif;font-size:15px;color:#3E2C1C;margin:0 0 14px;line-height:1.5;">Mon guide gratuit de 95 pages te donne les bases pour passer de 0 à 1000 Elo solidement : règles, principes d'ouverture, tactiques, finales.</p>
-        <a href="../guide-apprendre-les-echecs.html" style="display:inline-block;background:#3E2C1C;color:#F0D9B5;padding:12px 24px;border-radius:8px;font-family:Montserrat,sans-serif;font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase;text-decoration:none;">📕 Recevoir le guide gratuit →</a>
-      </div>
-    </aside>
-
-    <section id="fide-fede">
-      <h2>5. FIDE, Fédé française, lichess, chess.com : pourquoi vos différents Elos ne collent pas</h2>
-
-      <p>Si vous jouez sur plusieurs plateformes, vous avez sûrement remarqué : <strong>votre Elo lichess ≠ votre Elo chess.com ≠ votre Elo FIDE</strong>. C'est normal, et voici pourquoi.</p>
-
-      <h3>Elo FIDE</h3>
-
-      <p>Attribué par la Fédération Internationale des Échecs. Le plus « officiel ». Vous le gagnez uniquement en jouant dans des <strong>tournois homologués FIDE</strong> (cadence lente). La plupart des amateurs n'ont pas d'Elo FIDE car ils n'ont jamais joué ces tournois.</p>
-
-      <h3>Elo FFE (Fédération française)</h3>
-
-      <p>Équivalent français, basé sur les tournois homologués par la Fédération Française des Échecs. Utilisé entre clubs en France. Très proche de l'Elo FIDE mais pas identique (les mêmes joueurs peuvent avoir 50-100 points d'écart).</p>
-
-      <h3>Elo lichess</h3>
-
-      <p>Un « Glicko » en réalité, pas un Elo pur — un système dérivé qui prend en compte la fiabilité de l'évaluation. Lichess a <strong>tendance à gonfler les Elos</strong> par rapport à la FIDE : un joueur à 1800 lichess vaut environ 1500 FIDE.</p>
-
-      <h3>Elo chess.com</h3>
-
-      <p>Système propriétaire, souvent encore plus gonflé que lichess. Un joueur à 1800 chess.com vaut environ 1450-1500 FIDE.</p>
-
-      <div class="callout-box">
-        <strong>Équivalence approximative :</strong><br>
-        <strong>1500 FIDE</strong> ≈ <strong>1600 FFE</strong> ≈ <strong>1800 lichess</strong> ≈ <strong>1850 chess.com</strong>
-      </div>
-
-      <p>Ne prenez donc pas votre Elo lichess au premier degré si vous voulez comparer avec des joueurs de club. Pour une comparaison juste, divisez environ par 1,2.</p>
-    </section>
-
-    <section id="limites">
-      <h2>6. Les limites du système Elo</h2>
-
-      <p>L'Elo est un excellent outil, mais pas parfait. Voici ses trois limites principales :</p>
-
-      <h3>a. Il mesure la force relative, pas absolue</h3>
-
-      <p>Un joueur à 2000 Elo en France en 1970 ne joue pas forcément aussi bien qu'un joueur à 2000 Elo en 2026. L'inflation Elo existe — le pool mondial s'est élargi, les méthodes d'entraînement se sont modernisées. Les 2000 d'aujourd'hui jouent mieux que les 2000 d'il y a 50 ans.</p>
-
-      <h3>b. Il ne capte pas le style</h3>
-
-      <p>Deux joueurs à 1800 peuvent avoir des jeux radicalement différents : l'un tactique et agressif, l'autre positionnel et patient. L'Elo ne dit rien de ça.</p>
-
-      <h3>c. Il réagit lentement aux progrès récents</h3>
-
-      <p>Si vous faites un gros bond en qualité de jeu (par exemple après un stage intensif), votre Elo mettra 20-30 parties à rattraper votre vraie force. Entre-temps, vous battrez des joueurs « plus forts que vous sur le papier ».</p>
-    </section>
-
-    <section id="top-joueurs">
-      <h2>7. Les Elos record de l'histoire</h2>
-
-      <p>Pour mettre les choses en perspective, voici quelques records mémorables :</p>
-
-      <ul>
-        <li><strong>Magnus Carlsen, 2882 Elo (mai 2014)</strong> : plus haut Elo jamais atteint par un joueur humain. Record encore en vigueur.</li>
-        <li><strong>Garry Kasparov, 2851 Elo (juillet 1999)</strong> : le record précédent, tenu pendant 14 ans.</li>
-        <li><strong>Bobby Fischer, 2785 Elo (1972)</strong> : au moment du match du siècle contre Spassky.</li>
-        <li><strong>Judit Polgár, 2735 Elo (2005)</strong> : plus haut Elo jamais atteint par une femme. Voir notre <a href="judit-polgar-meilleure-joueuse-echecs.html">article sur Judit Polgár</a>.</li>
-        <li><strong>Maxime Vachier-Lagrave, 2819 Elo (2016)</strong> : plus haut Elo jamais atteint par un Français. Lire notre <a href="maxime-vachier-lagrave.html">portrait de MVL</a>.</li>
-      </ul>
-
-      <p>Un humain vs un moteur d'échecs moderne (Stockfish, AlphaZero) ? Les moteurs dépassent aujourd'hui les <strong>3500 Elo</strong> — des centaines de points au-dessus du meilleur humain de l'histoire. C'est pour ça que plus aucun champion ne joue sérieusement contre un ordinateur depuis 2005.</p>
-    </section>
-
-    <section id="conclusion">
-      <h2>Ce qu'il faut retenir</h2>
-
-      <p>Le classement Elo est une <strong>mesure probabiliste</strong> inventée par Arpad Elo en 1960. Il dit, en moyenne, à quel point un joueur est plus fort qu'un autre — mais ne dit rien du style, de la forme du moment, ou de votre potentiel d'amélioration.</p>
-
-      <p><strong>Règles d'or :</strong></p>
-
-      <ul>
-        <li>+200 Elo = ~76 % de victoires pour le plus fort.</li>
-        <li>+400 Elo = victoire quasi-systématique pour le plus fort.</li>
-        <li>Un Elo lichess/chess.com est surgonflé de ~150-200 points vs FIDE.</li>
-        <li>Chaque palier de +200 Elo demande <strong>plus de temps</strong> que le précédent (loi des rendements décroissants).</li>
-        <li>Le record du meilleur Elo humain jamais atteint est 2882 (Magnus Carlsen, 2014).</li>
-      </ul>
-
-      <p>Si votre Elo vous obsède, rappelez-vous qu'il n'est qu'un <strong>indicateur de sortie</strong>. Ce qui compte vraiment, c'est la qualité de votre travail : ouvertures, tactiques, analyse de vos parties, prise de décision. Le reste suit.</p>
-
-      <p><strong>Pour aller plus loin :</strong></p>
-
-      <ul>
-        <li><a href="combien-temps-devenir-bon-echecs.html">Combien de temps pour devenir bon aux échecs ?</a></li>
-        <li><a href="stagnation-echecs-progresser.html">Stagnation aux échecs : comment la briser</a></li>
-        <li><a href="debuter-echecs-guide-complet-0-500-elo.html">Débuter aux échecs : guide de 0 à 500 Elo</a></li>
-        <li><a href="professeur-ou-autodidacte-echecs.html">Professeur ou autodidacte ?</a></li>
-      </ul>
-    </section>
-
-  </div>
-
-    <!-- FAQ visible synchronisée avec le schema FAQPage -->
-    <!-- Encart auteur -->
-    <!-- blog-related:start -->
+<div class="article-intro"><p class="lead">Le <strong>classement Elo aux échecs</strong> estime votre force par rapport aux joueurs d’un même classement. Il évolue avec vos résultats et la force de vos adversaires. Pour comprendre un chiffre comme 1200 ou 1500, précisez toujours où il a été obtenu : FIDE, Chess.com et Lichess n’utilisent pas la même échelle.</p></div>
+<div class="highlight-box"><strong>À retenir :</strong> le calcul compare votre score réel au score attendu. Une victoire vaut 1 point, une nulle 0,5 et une défaite 0. Un écart Elo exprime une espérance de score, pas un pourcentage garanti de victoires. Il n’existe pas de conversion fixe entre les sites, ni de délai universel pour gagner 200 points.</div>
+<nav class="table-of-contents" aria-label="Sommaire"><h2>Sommaire</h2><ul><li><a href="#qui-est-elo">Pourquoi ce nom ?</a></li><li><a href="#comment-ca-marche">Calcul Elo : un exemple</a></li><li><a href="#les-niveaux">Que valent 1200 ou 1500 Elo ?</a></li><li><a href="#progresser">Gagner 200 points</a></li><li><a href="#fide-fede">FIDE, FFE, Chess.com et Lichess</a></li><li><a href="#limites">Les limites du classement</a></li><li><a href="#top-joueurs">Records et titres</a></li></ul></nav>
+<section id="qui-est-elo"><h2>1. Pourquoi parle-t-on de classement Elo ?</h2><p>Elo est le nom d’Arpad Elo, qui a conçu le système ; ce n’est pas un acronyme. Son principe est de mesurer une force relative à partir des résultats entre joueurs.</p><p>Dans le langage courant, on appelle souvent « Elo » tout classement d’échecs. Techniquement, la FIDE utilise Elo, Chess.com utilise une variante de Glicko et Lichess utilise Glicko-2. Ces différences sont détaillées dans <a href="https://lichess.org/page/rating-systems" target="_blank" rel="noopener noreferrer">la présentation des systèmes de classement par Lichess</a>.</p></section>
+<section id="comment-ca-marche"><h2>2. Comment se calcule l’Elo aux échecs ?</h2><p>Le calcul confronte le résultat obtenu à celui attendu compte tenu de l’écart entre les joueurs. Une victoire rapporte plus face à un adversaire mieux classé. Une défaite coûte davantage face à un adversaire moins bien classé.</p><p>Pour un joueur déjà classé, l’idée générale est : <strong>variation = K × (score réel − score attendu)</strong>. K règle l’ampleur du changement. Le calcul officiel comporte des conditions et un arrondi sur la période de classement.</p><h3>Un exemple entre deux joueurs de même classement</h3><p>Avec des classements égaux, le score attendu est 0,5. Prenons K = 20 pour illustrer le calcul :</p><ul><li><strong>Victoire :</strong> 20 × (1 − 0,5) = +10 points.</li><li><strong>Nulle :</strong> 20 × (0,5 − 0,5) = 0 point.</li><li><strong>Défaite :</strong> 20 × (0 − 0,5) = −10 points.</li></ul><p>Cet exemple ne signifie pas que chaque partie fait gagner ou perdre dix points : K et l’écart de classement changent le résultat.</p><h3>Score attendu et probabilité de victoire</h3><p>Un écart de 200 points correspond dans la table FIDE à un score attendu proche de 0,76 pour le mieux classé. Les nulles comptent pour un demi-point : <strong>ce n’est pas une prévision de 76 % de victoires</strong>.</p><h3>À quoi sert le coefficient K ?</h3><p>Les nouveaux classés, les jeunes joueurs et les joueurs dont le classement a atteint 2400 ne relèvent pas tous des mêmes conditions. Le titre de grand maître ne détermine pas, à lui seul, K. Consultez votre fiche et les articles 8.3 du <a href="https://handbook.fide.com/chapter/B022024" target="_blank" rel="noopener noreferrer">règlement de calcul FIDE</a>.</p></section>
+<section id="les-niveaux"><h2>3. Que valent 1200, 1500 ou 2000 Elo ?</h2><p><strong>Dans quel classement et à quelle cadence ?</strong> Un 1200 en rapide sur un site n’est pas directement comparable à 1200 en blitz ailleurs. Les catégories « débutant », « intermédiaire » et « joueur de club » sont des repères pédagogiques, pas des titres officiels attribués à chaque tranche de points.</p><div class="table-responsive"><table><caption>Interpréter son classement sans fausse équivalence</caption><thead><tr><th scope="col">Situation</th><th scope="col">Repère utile</th></tr></thead><tbody><tr><td>Débutant en ligne</td><td>Vérifiez les règles acquises et les pièces laissées en prise.</td></tr><tr><td>1200 ou 1500 sur un site</td><td>Comparez vos résultats à ceux du même site et de la même cadence.</td></tr><tr><td>Joueur de club</td><td>Précisez le classement officiel et la cadence du tournoi.</td></tr><tr><td>Objectif de titre</td><td>Vérifiez les critères FIDE applicables.</td></tr></tbody></table></div><p>Pour construire vos premiers réflexes, suivez le <a href="debuter-echecs-guide-complet-0-500-elo.html">programme pour viser 500 en ligne</a>. Pour comprendre vos erreurs actuelles, partez de l’analyse de vos parties.</p></section>
+<section id="progresser"><h2>4. Combien de temps pour gagner 200 points Elo ?</h2><p>Aucun calendrier fiable ne transforme un volume d’heures en gain individuel de 200 points. Votre point de départ, vos adversaires, le nombre de parties classées et le travail réalisé comptent. Quelques résultats peuvent masquer la tendance.</p><ol><li>Conservez la même plateforme et la même cadence.</li><li>Relevez une difficulté répétée dans plusieurs parties.</li><li>Travaillez-la avec des exercices et vérifiez si elle revient moins souvent.</li><li>Faites un bilan régulier sans imposer une hausse mensuelle.</li></ol><p>La page sur le <a href="combien-temps-devenir-bon-echecs.html">temps nécessaire pour progresser</a> aide à définir vos étapes. Consultez aussi les <a href="stagnation-echecs-progresser.html">pistes pour sortir d’une stagnation</a>.</p></section>
+<section id="fide-fede"><h2>5. Pourquoi mes classements FIDE, Chess.com et Lichess diffèrent-ils ?</h2><h3>FIDE et compétitions en France</h3><p>La FIDE publie des classements distincts en standard, rapide et blitz. En France, la FFE organise et homologue des compétitions ; identifiez le classement réellement utilisé plutôt que supposer une échelle unique « FFE ». Vérifiez la cadence, l’homologation et votre fiche.</p><h3>Chess.com et Lichess</h3><p>Chaque plateforme a sa population de joueurs, son système et ses classements par cadence. Le classement des problèmes tactiques est encore une autre mesure.</p><p><strong>Enlever 200 points ou diviser par 1,2 ne donne pas votre Elo FIDE.</strong> Pour obtenir un classement officiel, jouez les compétitions homologuées correspondantes. Pour choisir une plateforme, voyez le <a href="comment-jouer-echecs-en-ligne.html#comparatif">comparatif Chess.com et Lichess</a>.</p></section>
+<section id="limites"><h2>6. Ce que votre classement ne dit pas de vous</h2><p>L’Elo ne mesure ni votre intelligence, ni votre potentiel, ni votre plaisir à jouer. Deux personnes de même classement peuvent avoir des forces différentes. Une bonne connaissance des ouvertures peut coexister avec des difficultés en finales.</p><p>Le nombre de parties et le caractère provisoire du classement comptent aussi. Une hausse du classement des puzzles ne prouve pas une hausse équivalente du niveau en partie. Savez-vous expliquer une correction, vérifier une menace et jouer les <a href="finales-echecs.html">finales élémentaires</a> étudiées ? Ces observations complètent le chiffre.</p></section>
+<section id="top-joueurs"><h2>7. Records Elo et titres : que comparer ?</h2><p>Distinguez classement publié, estimation en direct et cadence. Les portraits de <a href="magnus-carlsen-parcours-champion-monde.html">Magnus Carlsen</a> et de <a href="judit-polgar-meilleure-joueuse-echecs.html">Judit Polgár</a> présentent leurs parcours. Pour un classement actuel, consultez les <a href="https://ratings.fide.com/" target="_blank" rel="noopener noreferrer">listes officielles FIDE</a>.</p><p>Un titre reste distinct du classement du moment : un joueur peut le conserver après une baisse d’Elo. Les conditions d’attribution peuvent comprendre des normes ou des voies d’accès particulières. Un chiffre seul ne confère donc pas automatiquement un titre.</p></section>
+<div class="article-recommendation"><h3>Travailler les bases au-delà du classement</h3><p>Le guide gratuit de 95 pages rassemble règles, ouvertures, tactique et finales, avec des exercices corrigés.</p><a href="../guide-apprendre-les-echecs.html">Recevoir le guide d’échecs gratuit</a></div>
+<p>Vous cherchez un regard extérieur ? Le <a href="../#contact">premier cours offert</a> permet de choisir une difficulté à travailler, à Paris, Versailles ou en visio.</p>
+</div>
+<!-- blog-related:start -->
     <aside class="blog-related" aria-labelledby="blog-related-title">
       <p class="blog-related__eyebrow">Poursuivre votre lecture</p>
       <h2 class="blog-related__title" id="blog-related-title">À lire aussi</h2>
       <ul class="blog-related__list">
-        <li><a class="blog-related__card" href="combien-temps-devenir-bon-echecs.html"><h3>Devenir Bon aux Échecs : Combien de Temps Faut-il Vraiment ?</h3><p>Comprendre les étapes d’apprentissage et organiser sa pratique.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
-        <li><a class="blog-related__card" href="debuter-echecs-guide-complet-0-500-elo.html"><h3>Débuter aux Échecs : De Zéro à 500 Elo</h3><p>Structurer son apprentissage des règles, des tactiques et des finales.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
-        <li><a class="blog-related__card" href="stagnation-echecs-progresser.html"><h3>Stagnation aux Échecs : 8 Pistes pour Progresser</h3><p>Identifier les habitudes à revoir lorsque la progression ralentit.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
+        <li><a class="blog-related__card" href="combien-temps-devenir-bon-echecs.html"><h3>Combien de temps pour devenir bon aux échecs ?</h3><p>Comprendre les étapes d’apprentissage et organiser sa pratique.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
+        <li><a class="blog-related__card" href="debuter-echecs-guide-complet-0-500-elo.html"><h3>Débuter aux échecs : programme pour viser 500 Elo en ligne</h3><p>Structurer son apprentissage des règles, des tactiques et des finales.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
+        <li><a class="blog-related__card" href="stagnation-echecs-progresser.html"><h3>Progresser aux échecs : 8 pistes pour sortir d’un plateau</h3><p>Identifier les habitudes à revoir lorsque la progression ralentit.</p><span class="blog-related__read">Lire l’article <span aria-hidden="true">→</span></span></a></li>
       </ul>
     </aside>
     <!-- blog-related:end -->
@@ -463,19 +211,11 @@
     <section class="schema-faq" id="schema-faq" data-schema-faq="true" aria-labelledby="schema-faq-title">
       <h2 id="schema-faq-title">Questions fréquentes</h2>
       <div class="schema-faq-list">
-        <div class="schema-faq-item">
-          <h3>Qu'est-ce que le classement Elo aux échecs ?</h3>
-          <p>Le classement Elo est un système de mesure probabiliste du niveau aux échecs, inventé par le physicien hongrois-américain Arpad Elo, adopté par la fédération américaine en 1960 puis par la FIDE en 1970. Il prédit le résultat d'une partie à partir de la différence de niveau : avec 200 points d'écart, le joueur le plus fort gagne environ 76 % des parties. Une partie de tournoi fait généralement gagner ou perdre entre 5 et 15 points Elo.</p>
-        </div>
-        <div class="schema-faq-item">
-          <h3>Quel est un bon classement Elo aux échecs ?</h3>
-          <p>Aux échecs, un joueur est débutant absolu sous 800 Elo, intermédiaire entre 1200 et 1500, joueur de club entre 1500 et 1800 et fort joueur de club entre 1800 et 2100. Le titre de Grand Maître correspond à 2500 Elo et plus, détenu par environ 2000 joueurs dans le monde. Un amateur sérieux qui joue régulièrement et prend des cours peut atteindre 1600 à 1800 Elo en 2 à 3 ans.</p>
-        </div>
-        <div class="schema-faq-item">
-          <h3>Pourquoi mon Elo Lichess est-il plus élevé que mon Elo FIDE ?</h3>
-          <p>Les classements en ligne sont gonflés par rapport au classement FIDE : un joueur à 1800 sur Lichess vaut environ 1500 Elo FIDE, et 1800 sur Chess.com vaut environ 1450 à 1500 FIDE. L'équivalence approximative est 1500 FIDE = 1600 FFE = 1800 Lichess = 1850 Chess.com. Pour comparer un Elo en ligne avec des joueurs de club, il faut le diviser par environ 1,2.</p>
-        </div>
-      </div>
+<div class="schema-faq-item"><h3>Qu’est-ce que le classement Elo aux échecs ?</h3><p>Le classement Elo estime la force relative d’un joueur à partir de ses résultats face à des adversaires classés. Il ne mesure ni son intelligence ni son potentiel de progression.</p></div>
+<div class="schema-faq-item"><h3>Comment se calcule une variation Elo ?</h3><p>Le principe est de multiplier la différence entre score réel et score attendu par un coefficient K. Avec K égal à 20, une victoire contre un joueur de même classement donne une variation illustrative de dix points, avant les règles de calcul de la période.</p></div>
+<div class="schema-faq-item"><h3>Est-ce que 1200 Elo est un bon niveau ?</h3><p>Cela dépend du classement : précisez la plateforme, la cadence et le caractère provisoire ou établi du chiffre. Les catégories débutant et intermédiaire ne constituent pas une classification universelle identique entre sites.</p></div>
+<div class="schema-faq-item"><h3>Peut-on convertir son Elo Lichess ou Chess.com en Elo FIDE ?</h3><p>Il n’existe pas de conversion fixe fiable pour un individu. Les systèmes, les populations et les cadences diffèrent. Suivez votre progression au sein d’un même classement et jouez des compétitions homologuées pour obtenir le classement officiel correspondant.</p></div>
+</div>
     </section>
 
     </article>
